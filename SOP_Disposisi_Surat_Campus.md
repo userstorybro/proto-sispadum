@@ -1,10 +1,10 @@
 # STANDAR OPERASIONAL PROSEDUR (SOP)
 ## DISPOSISI SURAT MASUK
-### Universitas Muhammadiyah Palu
+### Campus
 
 ## 1. TUJUAN
 
-SOP ini bertujuan untuk mengatur alur pengelolaan dan tindak lanjut surat masuk melalui mekanisme disposisi yang tertib, akuntabel, dan tepat waktu di lingkungan Universitas Muhammadiyah Palu.
+SOP ini bertujuan untuk mengatur alur pengelolaan dan tindak lanjut surat masuk melalui mekanisme disposisi yang tertib, akuntabel, dan tepat waktu di lingkungan Campus.
 
 ---
 
@@ -76,8 +76,8 @@ SOP ini berlaku untuk seluruh surat masuk yang diterima oleh pimpinan universita
 7. Surat beserta lembar disposisi dikembalikan ke sekretariat untuk diteruskan.
 
 > **Contoh nyata (dari dokumen):**  
-> Surat undangan Lokakarya UM Makassar diterima tanggal 13 April 2026.  
-> Rektor (Prof. Dr. H. Rajindra, S.E., M.M.) mendisposisi kepada **Wakil Rektor I** dengan catatan: *"Proses ke saya"*.
+> Surat undangan Lokakarya Another Campus diterima tanggal 13 April 2026.  
+> Rektor ([Rektor Name]) mendisposisi kepada **Wakil Rektor I** dengan catatan: *"Proses ke saya"*.
 
 ### Langkah 4 — Disposisi Lanjutan oleh Wakil Rektor I
 
@@ -91,7 +91,7 @@ SOP ini berlaku untuk seluruh surat masuk yang diterima oleh pimpinan universita
    - Membubuhkan **tanda tangan dan tanggal**
 
 > **Contoh nyata (dari dokumen):**  
-> Wakil Rektor I (Dr. Sudirman, S.K.M., M.Kes) mendisposisi kepada **Sekretaris** pada 14 April 2026 dengan catatan: *"Buat surat tugas 1. WR I & Rektor yg mengikuti kegiatan ini"*.
+> Wakil Rektor I ([WR1 Name]) mendisposisi kepada **Sekretaris** pada 14 April 2026 dengan catatan: *"Buat surat tugas 1. WR I & Rektor yg mengikuti kegiatan ini"*.
 
 ### Langkah 5 — Pelaksanaan Tindak Lanjut oleh Sekretariat/Unit
 
@@ -116,7 +116,7 @@ SOP ini berlaku untuk seluruh surat masuk yang diterima oleh pimpinan universita
     - Surat Tugas diserahkan kepada yang bersangkutan dan diarsipkan.
 
 > **Contoh nyata (dari dokumen):**  
-> Surat Tugas No. 112/TGS/II.3 AU/UMP/A/2026 diterbitkan pada 15 April 2026 untuk menugaskan **Rektor (Prof. Dr. H. Rajindra, S.E., M.M.)** dan **Wakil Rektor I (Dr. Sudirman, S.K.M., M.Kes)** menghadiri Lokakarya UM Makassar, 20 April 2026.
+> Surat Tugas No. 112/TGS/II.3 AU/CP/A/2026 diterbitkan pada 15 April 2026 untuk menugaskan **Rektor ([Rektor Name])** dan **Wakil Rektor I ([WR1 Name])** menghadiri Lokakarya Another Campus, 20 April 2026.
 
 ### Langkah 7 — Pengarsipan
 
@@ -208,12 +208,12 @@ SOP ini berlaku untuk seluruh surat masuk yang diterima oleh pimpinan universita
 
 | | |
 |---|---|
-| **Disusun oleh** | Sekretariat Universitas Muhammadiyah Palu |
+| **Disusun oleh** | Sekretariat Campus |
 | **Diperiksa oleh** | Wakil Rektor II |
-| **Disahkan oleh** | Rektor Universitas Muhammadiyah Palu |
-| **Nama Rektor** | Prof. Dr. H. Rajindra, S.E., M.M. — NBM. 844 792 |
+| **Disahkan oleh** | Rektor Campus |
+| **Nama Rektor** | [Rektor Name] — NBM. 844 792 |
 
 ---
 
-> Universitas Muhammadiyah Palu  
+> Campus  
 > *"Billahi Taufik Walhidayah"*

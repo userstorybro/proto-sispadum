@@ -20,7 +20,7 @@ const STATE = {
     // Rich Dummy Data
     letters: [
         { id: '110/UM/V/2026', sender: 'LLDIKTI Wilayah IX', hal: 'Pemberitahuan Akreditasi Institusi', date: '2026-05-10', status: 'Pending', urgency: 'Segera', type: 'Masuk' },
-        { id: '111/UM/V/2026', sender: 'Universitas Muhammadiyah Malang', hal: 'MoU Studi Banding', date: '2026-05-09', status: 'In Disposition', urgency: 'Normal', type: 'Masuk' },
+        { id: '111/UM/V/2026', sender: 'External Campus', hal: 'MoU Studi Banding', date: '2026-05-09', status: 'In Disposition', urgency: 'Normal', type: 'Masuk' },
         { id: '045/SK/R/2026', sender: 'Internal (Rektorat)', hal: 'SK Pemberhentian dan Pengangkatan Pejabat', date: '2026-05-08', status: 'In Disposition', urgency: 'Rahasia', type: 'Masuk' },
         { id: 'ST-2026-05-001', sender: 'Fakultas Teknik (Bridged Internal)', hal: 'Surat Tugas Pendampingan Akreditasi', date: '2026-05-10', status: 'Pending', urgency: 'Normal', type: 'Masuk' },
         { id: '001/FAK-A/V/2026', sender: 'Internal (Fakultas A)', hal: 'Undangan Rapat Koordinasi Kurikulum', date: '2026-05-10', status: 'Bridged to Fak B', urgency: 'Normal', type: 'Keluar (Bridged)' },
@@ -43,8 +43,8 @@ const STATE = {
         { id: 'REQ-002', type: 'Surat Izin', hal: 'Izin Kegiatan Mahasiswa (BEM)', date: '2026-05-10', status: 'Pending Signature' }
     ],
     trackingHistory: [
-        { date: '2026-05-08 09:15', actor: 'Ahmad (Tata Usaha)', action: 'Registered Incoming Letter', note: 'Surat dari LLDIKTI diterima via email.' },
-        { date: '2026-05-08 09:20', actor: 'Ahmad (Tata Usaha)', action: 'Routed to Rektor', note: 'Disposisi awal ke pimpinan.' },
+        { date: '2026-05-08 09:15', actor: '[Admin Name] (Tata Usaha)', action: 'Registered Incoming Letter', note: 'Surat dari LLDIKTI diterima via email.' },
+        { date: '2026-05-08 09:20', actor: '[Admin Name] (Tata Usaha)', action: 'Routed to Rektor', note: 'Disposisi awal ke pimpinan.' },
         { date: '2026-05-09 10:30', actor: 'Rektor', action: 'Routed to Wakil Rektor I', note: 'Mohon dipelajari dan disiapkan balasan.' },
         { date: '2026-05-10 14:00', actor: 'Wakil Rektor I', action: 'Completed (Diproses)', note: 'Sudah didelegasikan ke BAAK untuk penyusunan berkas.' },
         

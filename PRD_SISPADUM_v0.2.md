@@ -16,10 +16,10 @@
 | **Target Ship** | TBD |
 | **Version** | 0.3 |
 
-> **v0.3 Refinement Notes:** This revision aligns the routing logic and SLAs strictly with the **SOP_Disposisi_Surat_UM_Palu.md** document. Key changes include clarifying that the system auto-generates the digital Lembar Disposisi (no manual upload by Tata Usaha), correcting the initiator of disposition actions (Pejabat, not Tata Usaha), and integrating the official time limits (1x24 hours for disposition, 2 working days for execution).
+> **v0.3 Refinement Notes:** This revision aligns the routing logic and SLAs strictly with the **SOP_Disposisi_Surat_Campus.md** document. Key changes include clarifying that the system auto-generates the digital Lembar Disposisi (no manual upload by Tata Usaha), correcting the initiator of disposition actions (Pejabat, not Tata Usaha), and integrating the official time limits (1x24 hours for disposition, 2 working days for execution).
 >
 > **v0.2 Refinement Notes:** This revision incorporates insights from two new sources:
-> 1. **LOKA KARYA UM MAKASSAR.pdf** — A real official correspondence packet from UM Makassar (April 2026), including an invitation letter (Surat Undangan), two Lembar Disposisi from Universitas Muhammadiyah Palu, and a Surat Tugas. This reveals the actual document types, approval hierarchy, and disposisi workflow used in Muhammadiyah university administration.
+> 1. **LOKA KARYA UM MAKASSAR.pdf** — A real official correspondence packet from UM Makassar (April 2026), including an invitation letter (Surat Undangan), two Lembar Disposisi from Campus, and a Surat Tugas. This reveals the actual document types, approval hierarchy, and disposisi workflow used in Muhammadiyah university administration.
 > 2. **routing_knowledge.txt** — Domain knowledge explaining the "disposisi" concept, routing workflows, and best practices for document routing in Indonesian office administration.
 
 ---
@@ -55,13 +55,13 @@ Replace the entire paper-based Lembar Disposisi and surat workflow with a digita
 - Replace the campus academic system (grades, transcripts, academic records, attendance).
 - Handle financial transactions, tuition, or payroll.
 - Provide real-time chat or messaging between officials.
-- Support multi-campus federation (e.g., UM Makassar routing directly into UM Palu's system) in v1 — each campus operates its own SISPADUM instance.
+- Support multi-campus federation (e.g., UM Makassar routing directly into Campus's system) in v1 — each campus operates its own SISPADUM instance.
 - Automate the content or decision of a disposition — the system routes the letter; the pejabat writes the disposition instruction.
 - Integrate with external government portals (e.g., SRIKANDI/e-Office Kemendikbud) in v1.
 
 **Deferred to next iteration:**
 
-- Inter-campus digital correspondence (e.g., UM Makassar sends a digital surat directly into UM Palu's SISPADUM inbox).
+- Inter-campus digital correspondence (e.g., UM Makassar sends a digital surat directly into Campus's SISPADUM inbox).
 - Mobile native app (Android/iOS) with push notifications — v1 ships as a responsive PWA.
 - AI-assisted disposition suggestion based on letter content and historical routing patterns.
 - Legally binding digital signature integration (e.g., PeruriSign / BSSN-certified e-sign).

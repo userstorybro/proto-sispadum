@@ -1,8 +1,8 @@
-# Struktur Organisasi Pejabat Universitas Muhammadiyah Palu
+# Struktur Organisasi Pejabat Campus
 
 ```mermaid
 mindmap
-  root((UM Palu))
+  root((Campus))
     Pimpinan
       Rektor
       BPH
