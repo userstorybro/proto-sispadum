@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISPADUM Prototype</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="logo">
+            <span class="logo-icon">✉️</span>
+            <h1>SISPADUM</h1>
+        </div>
+        <div style="flex:1"></div>
+        <div class="notifications" id="notifications" style="margin-right: 1.5rem; cursor: pointer; position: relative;" title="SLA Alerts">
+            🔔 <span class="badge overdue" style="position: absolute; top: -8px; right: -25px; font-size: 0.65rem; padding: 0.1rem 0.3rem;">1 Overdue</span>
+        </div>
+        <div class="role-selector">
+            <label for="role-select">Viewing as:</label>
+            <select id="role-select">
+                <option value="tata-usaha">Tata Usaha (Admin)</option>
+                <option value="tu-fak-a">Tata Usaha (Fakultas A)</option>
+                <option value="tu-fak-b">Tata Usaha (Fakultas B)</option>
+                <option value="rektor">Rektor</option>
+                <option value="wr1">Wakil Rektor 1</option>
+                <option value="sekretaris">Sekretaris Universitas</option>
+                <option value="lppm">Ketua LPPM</option>
+                <option value="dekan-fak-b">Dekan (Fakultas B)</option>
+                <option value="kaprodi-fak-b">Kaprodi (Fakultas B)</option>
+                <option value="requester">Requester (Staff/Lecturer)</option>
+                <option value="public">Public (QR/Document Tracking)</option>
+            </select>
+        </div>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <!-- Populated by JS based on role -->
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="main-content">
+            <!-- Populated by JS based on role and active tab -->
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div id="modal-container" class="modal-container">
+            <!-- Modal Content Populated by JS -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
